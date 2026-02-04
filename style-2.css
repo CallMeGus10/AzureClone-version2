@@ -1,0 +1,515 @@
+.resources-sub{
+    font-size: 0.8em;
+    font-weight: 500;
+}
+
+.resources-title{
+    font-size: 2em;
+    font-weight: 500;
+}
+
+.resources-buttons button{
+    border: 1px solid rgb(219, 219, 219);
+    background-color: white;
+    padding: 13px;
+    width: 200px;
+    text-align: start;
+    font-size: 1em;
+    font-weight: 500;
+}
+
+.resources-buttons{
+    display: flex;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    scroll-behavior: smooth;
+}
+
+.resources-buttons button:hover{
+    border-bottom: 4px solid #04497e;
+}
+
+.resources-btn-1 button{
+    border-bottom-left-radius: 8px;
+    border-top-left-radius: 8px;
+    border-bottom: 4px solid #04497e;
+}
+
+.resources{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 50px 30px;
+    padding-top: 90px;
+}
+
+.resources-top{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+}
+
+.explore-p{
+    font-size: 1em;
+}
+
+.explore-btn-sec{
+    display: flex;
+    gap: 10px;
+    text-align: center;
+    justify-content: center;
+}
+
+.explore-btn button{
+    padding: 8px 10px;
+    background-color: #0078d4;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.explore-btn button:hover{
+    background-color: #066bb8;
+}
+
+.explore-btn-p{
+    color: #04497e;
+    font-size: 0.9em;
+    font-weight: 500;
+    padding-top: 5px;
+    cursor: pointer;
+}
+
+.explore-img{
+    background-image: url(images/new-explore.jpeg);
+    background-position: bottom;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+    box-shadow: 0 1px 8px rgba(0, 0, 0, 0.5);
+    align-items: center;
+    overflow: hidden;
+}
+
+.explore-img img{
+    padding: 20px;
+    width: 100%;
+    border-radius: 15px;
+    box-sizing: border-box;
+    display: block;
+}
+
+.explore{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 50px 30px;
+    text-align: center;
+    padding-bottom: 90px;
+}
+
+.resources-and-explore{
+    background-image: url(images/new-explore.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.globe-title{
+    font-size: 2em;
+    font-weight: 500;
+    color: white;
+    line-height: 35px;
+}
+
+.globe-p{
+    color: white;
+    padding: auto 30px;
+}
+
+.globe-btn button{
+    background-color: #93c3e9;
+    color: black;
+    padding: 18px;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.globe-contents{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 50px 20px;
+    justify-content: center;
+    text-align: center;
+}
+
+.globe{
+    background-image: url(images/globe.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.customer-option-buttons{
+    display: none;
+}
+
+.customer-sub{
+    font-size: 0.8em;
+    font-weight: 500;
+}
+
+.customer-title{
+    font-size: 1.8em;
+    font-weight: 500;
+    line-height: 35px;
+}
+
+.customer-btn button{
+    padding: 10px;
+    font-size: 1em;
+    font-weight: 500;
+    color: #032d4d;
+    border: 2px solid black;
+    border-radius: 8px;
+    background-color: #f1f5fd;
+    cursor: pointer;
+}
+
+.customer-top{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.customer-top-1{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.customer-img img{
+    border-radius: 10px;
+}
+
+.premier-logo img{ 
+    border: 1px solid rgb(223, 221, 221);
+    border-radius: 8px;
+}
+
+.premier-title{
+    font-size: 1.1em;
+    font-weight: 500;
+}
+
+.premier{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.premier-p{
+    font-size: 0.9em;
+}
+
+.customer-product-title{
+    font-size: 0.8em;
+    font-weight: 500;
+}
+
+.customer-link-img img{
+    border: 1px solid rgb(199, 197, 197);
+    padding: 2px;
+    border-radius: 5px;
+}
+
+.customer-link-p a{
+    font-size: 0.8em;
+    font-weight: 500;
+    color: #032d4d;
+}
+
+.customer-box-btn button{
+    background-color: #0078d4;
+    color: white;
+    padding: 15px;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.9em;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.customer-box-btn button:hover{
+    background-color: #066bb8;
+}
+
+.customer-links-1{
+    display: flex;
+    white-space: wrap;
+}
+
+.customer-links{
+    display: flex;
+    gap: 20px;
+}
+
+.customer-products{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.customer-detail-sec{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.customer-box{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 8px;
+    border: 1px solid rgb(201, 198, 198);
+    border-radius: 12px;
+    min-width: 100%;
+    background-color: white;
+}
+
+.customer-contents{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    
+}
+
+.customer-box-sec{
+    display: flex;
+    overflow-x: scroll;
+    gap: 10px;
+    scrollbar-width: none;
+}
+.customer{
+    padding: 50px 20px;
+    background-color: #f9fbff;
+}
+
+.next-step-title{
+    font-size: 2em;
+    font-weight: 500;
+}
+
+.next-box-title{
+    font-size: 1.2em;
+    font-weight: 500;
+}
+
+.next-box-p{
+    font-size: 1em;
+    font-weight: 400;
+}
+
+.next-box-btn{
+    display: flex;
+    gap: 10px;
+}
+
+.get-start button{
+    padding: 8px 10px;
+    background-color: #0078d4;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.get-start button:hover{
+    background-color: #066bb8;
+}
+
+.get-start-p{
+    color: #04497e;
+    font-size: 0.9em;
+    font-weight: 500;
+    padding-top: 5px;
+    cursor: pointer;
+}
+
+.next-box{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    border: none;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 1px 8px rgba(0, 0, 0, 0.3);
+    background-color: white;
+    justify-content: center;
+}
+
+.next-box-top{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.next-box-sec{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+}
+
+.next-step-contents{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+.next-step-title{
+    text-align: center;
+}
+
+.next-step{
+    background-image: url(images/new-next.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.get-azure-p{
+    font-size: 1em;
+    font-weight: 500;
+}
+
+.get-azure-img img{
+    width: 25px;
+
+}
+
+.get-azure{
+    display: flex;
+    gap: 10px;
+    padding: 12px 8px;
+    background-color: rgb(236, 235, 235);
+    max-width: 220px;
+    cursor: pointer;
+}
+
+.social-media{
+    display: flex;
+    gap: 25px;
+    padding-left: 30px;
+    cursor: pointer;
+}
+
+.social-sec{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.footer-top-sec{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.footer-top-sec div{
+    cursor: pointer;
+}
+
+.explore-azure, .products-and-pricing,
+.solutions-and-support, .partners,
+.resources-f, .cloud-compute{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.explore-azure-title{
+    font-size: large;
+}
+
+.explore-azure-title{
+    font-size: 1.3em;
+    font-weight: 500;
+}
+
+.footer-contents div, span{
+    font-size: 0.9em;
+    font-weight: 400;
+    color: rgb(85, 84, 84);
+}
+
+.lang{
+    display: flex;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.privacy{
+    display: flex;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.footer-down-1{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.footer-down-2{
+    width: 80%;
+}
+
+.footer-down-2 span{
+    padding-right: 10px;
+    cursor: pointer;
+}
+
+.footer-down-sec{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer-contents{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 30px 20px;
+    background-color: rgb(235, 235, 235);
+}
+
+.done-and-dusted-p button{
+    font-size: 1.2em;
+    font-weight: 600;
+    color: white;
+    background-color: #066bb8;
+    border: none;
+    border-radius: 8px;
+    padding: 17px;
+    position: fixed;
+    bottom: 0;
+    right: 20px;
+    z-index: 5;
+}
+
+.done-and-dusted button{
+    cursor: pointer;
+}

@@ -1,0 +1,728 @@
+body {
+  margin: 0 auto;
+  height: 100%;
+  padding: 0;
+  font-family: "Segoe UI", SegoeUI, Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  color: black; /* Azure neutral text */
+  background-color: white;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.nav-left, .nav-right{
+    display: none;
+}
+
+.nav-top{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    margin: 10px;
+}
+
+.top-search{
+    position: absolute;
+    left: 0;
+    cursor: pointer;
+}
+
+.mobile-microsoft-icon{
+    cursor: pointer;
+}
+
+.mobile-nav-top{
+    border-bottom: 1px solid rgb(228, 228, 228);
+    width: 100%;
+}
+
+.nav-down{
+    display: flex;
+    gap: 5px;
+    margin: 5px 10px;
+    margin-left: 20px;
+    cursor: pointer;
+}
+
+.mobile-azure-p{
+    font-size: 1.1em;
+    font-weight: 500;
+}
+
+.mobile-azure-more{
+    margin-top: 3px;
+    cursor: pointer;
+}
+
+.mobile-nav-down{
+    border-bottom: 1px solid rgb(228, 228, 228);
+}
+
+.mobile-banner img{
+    height: 100%;
+    width: 100%;
+}
+
+.azure-mobile-sub{
+    font-size: 0.8em;
+    font-weight: 500;
+}
+
+.azure-mobile-main{
+    font-size: 2.5em;
+    font-weight: 600;
+    line-height: 50px;
+}
+
+.under-banner{
+    padding: 10px 20px;
+    padding-top: 0px;
+    background-color: rgb(246, 252, 255);
+    margin-top: -5px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-bottom: 50px;
+    border-bottom: 1px solid rgb(228, 228, 228);
+    opacity: 0;
+    transform: translateY(100px);
+    animation: fadeUp 0.9s ease-out forwards;
+}
+
+@keyframes fadeUp{
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.azure-mobile-title{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.mobile-get-started-btn button{
+    background-color: #0078d4;
+    color: white;
+    padding: 17px 30px;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.mobile-get-started-btn button:hover{
+    background-color: #066bb8;
+}
+
+.mobile-explore-btn button{
+    background-color: rgb(246, 252, 255);
+    color: #04497e;
+    padding: 15px 30px;
+    width: 100%;
+    border: 2px solid black;
+    border-radius: 8px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.azure-mobile-btns{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.featured-big-container{
+    display: none;
+}
+
+.mobile-featured-news{
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 20px;
+}
+
+.featured-news-p{
+    font-size: 0.9em;
+    font-weight: 500;
+    color: #04497e;
+}
+
+.featured-news-container{
+    border-bottom: 4px solid #04497e;
+    background-color: white;
+    position: sticky;
+    top: 0px;
+    z-index: 10;
+    cursor: pointer;
+}
+
+.discover-top-sub{
+    font-size: 0.8em;
+    font-weight: 500;
+}
+
+.discover-top-title{
+    font-size: 2em;
+    font-weight: 600;
+    width: 90%;
+    line-height: 40px;
+}
+
+.discover-box-title{
+    font-size: 1.3em;
+    font-weight: 600;
+}
+
+.discover-box-p{
+    font-size: 1em;
+    line-height: 25px;
+}
+
+.read-blog-p{
+    color: #04497e;
+    font-weight: 500;
+    font-size: 0.9em;
+    margin-top: 5px;
+}
+
+.read-blog{
+    display: flex;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.blog-btn button{
+    padding: 8px 10px;
+    background-color: #0078d4;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.blog-btn button:hover{
+    background-color: #066bb8;
+}
+
+.discover-box-contents{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: white;
+    border: 1px solid rgb(226, 225, 225);
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.discover-mid-sec{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: -10px;
+}
+
+.discover-box-img img{
+    border-radius: 12px;
+}
+
+.discover-top{
+    padding: 20px;
+    padding-top: 60px;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: dis 0.8s ease-in-out forwards;
+}
+
+@keyframes dis{
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.discover-container{
+    background-image: url(images/new-discover.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.discover-contents{
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.discover-box, .discover-box-2, .discover-box-3{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 5px 20px;
+}
+
+.discover-box-sec{
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 50px;
+}
+
+.solutions-top-sub{
+    font-size: 0.8em;
+    font-weight: 500;
+}
+
+.solutions-top-title{
+    font-size: 2em;
+    font-weight: 600;
+    width: 90%;
+    line-height: 40px;
+}
+
+.solutions-scroll{
+    display: flex;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    gap: 10px;
+    white-space: nowrap;
+    margin-right: 15%;
+    margin-left: 3%;
+}
+
+.solutions-scroll button{
+    background-color: #c3d9eb;
+    color: #04497e;
+    font-size: 1em;
+    font-weight: 600;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    transform: background-color 1s ease;
+}
+
+.solutions-scroll button:hover{
+    background-color: #b6d2e9;
+}
+
+.solutions-scroll-1 button{
+    background-color: #04497e;
+    color: white;
+    font-size: 1em;
+    font-weight: 600;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.solutions-scroll-1 button:hover{
+    background-color: #04497e;
+}
+
+.foundry-title{
+    font-size: 1.2em;
+    font-weight: 500;
+}
+
+.foundry-top{
+    display: flex;
+    justify-content: space-between;
+}
+
+.foundry-more{
+    padding-top: 5px;
+}
+
+.foundry-p{
+    font-size: 1em;
+    line-height: 25px;
+}
+
+.foundry-links a{
+    color: #04497e;
+    font-weight: 500;
+    font-size: 0.9em;
+}
+
+.solutions-contents{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.foundry{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.foundry-links{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.video-sec{
+    position: relative;
+    z-index: 1;
+}
+
+.foundry-video img{
+    border-radius: 20px;
+}
+
+.play-btn{
+    position: absolute;
+    top: 45%;
+    left: 39%;
+}
+
+.play-btn button{
+    padding: 10px 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #0078d4;
+    cursor: pointer;
+}
+
+.play-btn button:hover{
+    background-color: #066bb8;
+}
+
+.foundry-options{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 20px;
+    cursor: pointer;
+}
+
+.divider{
+    height: 1px;
+    width: 100%;
+    background-color: rgb(175, 174, 174);
+}
+
+.option-detailed{
+    display: flex;
+    justify-content: space-between;
+}
+
+.option-name{
+    font-size: 1.2em;
+    font-weight: 500;
+}
+
+.option-more img{
+    width: 15px;
+    padding-top: 5px;
+}
+
+.view-solutions{
+    display: flex;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.view-solutions-btn button{
+    padding: 8px 10px;
+    background-color: #0078d4;
+    border: none;
+    border-radius: 8px;
+}
+
+.view-solutions-btn button:hover{
+    background-color: #066bb8;
+}
+
+.view-solutions-p{
+    color: #04497e;
+    font-size: 0.9em;
+    font-weight: 500;
+    padding-top: 5px;
+}
+
+.solutions{
+    background-image: url(images/new-next.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.products-top-sub{
+    font-size: 0.8em;
+    font-weight: 500;
+}
+
+.products-top-title{
+    font-size: 2em;
+    font-weight: 600;
+    width: 90%;
+    line-height: 40px;
+}
+
+.products-scroll{
+    display: flex;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    gap: 10px;
+    white-space: nowrap;
+    margin-right: 15%;
+    margin-left: 3%;
+}
+
+.products-scroll button{
+    background-color: #c3d9eb;
+    color: #04497e;
+    font-size: 1em;
+    font-weight: 600;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.products-scroll-1 button{
+    background-color: #04497e;
+    color: white;
+    font-size: 1em;
+    font-weight: 600;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 20px;
+}
+
+.azure-box-title{
+    font-size: 1.6em;
+    font-weight: 500;
+}
+
+.azure-box-p{
+    font-size: 1.1em;
+    line-height: 28px;
+}
+
+.azure-box-btn button{
+    background-color: #0078d4;
+    color: white;
+    padding: 15px;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.azure-box-content{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: end;
+    min-height: 400px;
+    padding: 20px;
+}
+
+.azure-box{
+    background-image: url(images/new-product.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 15px;
+    box-shadow: 0 1px 8px rgba(0, 0, 0, 0.3);
+    transition: box-shadow 0.25s ease, transform 0.25s ease;
+    z-index: 1;
+    position: relative;
+}
+
+.azure-box:hover{
+    transform: translateY(-1px);
+    box-shadow: 0 1px 8px rgba(0, 0, 0, 0.5);
+}
+
+.lil-box-title{
+    font-size: 1.3em;
+    font-weight: 500;
+}
+
+.lil-box-p{
+    font-size: 1em;
+    line-height: 25px;
+}
+
+.lil-box-link a{
+    color: #04497e;
+    font-size: 0.9em;
+    font-weight: 500;
+}
+
+.lil-box{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.lil-box-top{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.lil-box-logo img{
+    border-radius: 8px;
+    border: 1px solid rgb(228, 226, 226);
+    padding: 10px;
+}
+
+.lil-box{
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 1px 8px rgba(0, 0, 0, 0.3);
+    transition: box-shadow 0.25s ease, transform 0.25s ease;
+    background-color: white;
+}
+
+.lil-box:hover{
+    transform: translateY(-1px);
+    box-shadow: 0 1px 8px rgba(0, 0, 0, 0.5);
+}
+
+.products-contents{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 50px 20px;
+}
+
+.products-top{
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.products-box-sec{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.lil-box-sec{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.view-products{
+    display: flex;
+    gap: 10px;
+}
+
+.view-products-btn button{
+    padding: 8px 10px;
+    background-color: #0078d4;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.view-products-btn button{
+    background-color: #066bb8;
+}
+
+.view-products-p{
+    color: #04497e;
+    font-size: 0.9em;
+    font-weight: 500;
+    padding-top: 5px;
+    cursor: pointer;
+}
+
+.products{
+    background-color: #f1f5fd;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    overflow: visible;
+    z-index: -1;
+}
+
+.gartner-title{
+    font-size: 1.5em;
+    font-weight: 500;
+}
+
+.gartner-p{
+    font-size: 1.1em;
+    line-height: 25px;
+}
+
+.gartner-img-sec img{
+    border-radius: 15px;
+}
+
+.gartner-btn button{
+    background-color: #0078d4;
+    color: white;
+    padding: 15px;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.gartner-btn button:hover{
+    background-color: #066bb8;
+}
+
+.gartner-box-contents{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.gartner-detail-sec{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: end;
+}
+
+.detail-way{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.gartner-box{
+    padding: 10px;
+    padding-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 0 1px 8px rgba(0, 0, 0, 0.3);
+    transition: box-shadow 0.25s ease, transform 0.25s ease;
+    background-color: white;
+}
+
+.gartner-box:hover{
+    transform: translateY(-1px);
+    box-shadow: 0 1px 8px rgba(0, 0, 0, 0.5);
+}
+
+.gartner{
+    padding: 50px 20px;
+    background-image: url(images/new-gartner.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
